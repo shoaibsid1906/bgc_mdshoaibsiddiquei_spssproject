@@ -34,5 +34,6 @@ bgc_mdshoaibsiddiquei_spssproject/
 ## Conclusion
 The CHAID decision tree achieved 70.0% accuracy (outperforming the Neural Network baseline at 58.1%), identifying Loan_to_Income, credit_score, and event_type_Late_Notice as the primary drivers of default risk, while TwoStep and K-Means clustering organized the 600 borrowers into clear risk segments for portfolio management.
 
-## Author
-Md Shoaib Siddiquei - BBA General, Bhawanipur Global Campus
+## Team Members
+* **Md Shoaib Siddiquei** – BBA General, Bhawanipur Global Campus
+* **Byapreeta Saha** – BBA General, Bhawanipur Global Campus
